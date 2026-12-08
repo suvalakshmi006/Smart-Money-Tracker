@@ -1,0 +1,225 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fc;
+    color: #252b42;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #5546d9, #8970f2);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 15px;
+}
+
+/* Main */
+main {
+    width: 92%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+/* Section Heading */
+h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+/* Summary Cards */
+.summary {
+    margin-bottom: 35px;
+}
+
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    border-left: 5px solid #6c5ce7;
+}
+
+.card h3 {
+    color: #777;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.income-card {
+    border-left-color: #16a36a;
+}
+
+.income-card p {
+    color: #16a36a;
+}
+
+.expense-card {
+    border-left-color: #e74c5b;
+}
+
+.expense-card p {
+    color: #e74c5b;
+}
+
+.balance-card {
+    border-left-color: #6c5ce7;
+}
+
+.balance-card p {
+    color: #6c5ce7;
+}
+
+/* Transaction Form */
+.transaction-form,
+.transactions {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 35px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 18px;
+    border: 1px solid #dce0eb;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+form input:focus,
+form select:focus {
+    border-color: #6c5ce7;
+    box-shadow: 0 0 0 3px rgba(108,92,231,0.12);
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 14px;
+    background: #6c5ce7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #5141c7;
+}
+
+#formMessage {
+    margin-top: 12px;
+    color: #e74c5b;
+}
+
+/* Transaction History */
+#emptyMessage {
+    text-align: center;
+    padding: 25px;
+    color: #888;
+    background: #f8f8fc;
+    border-radius: 10px;
+}
+
+#transactionList {
+    list-style: none;
+}
+
+#transactionList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    border-bottom: 1px solid #eee;
+}
+
+#transactionList li.income {
+    border-left: 4px solid #16a36a;
+}
+
+#transactionList li.expense {
+    border-left: 4px solid #e74c5b;
+}
+
+#transactionList .amount {
+    font-weight: bold;
+}
+
+#transactionList .income .amount {
+    color: #16a36a;
+}
+
+#transactionList .expense .amount {
+    color: #e74c5b;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 22px;
+    color: #888;
+    font-size: 14px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    .summary-cards {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    .transaction-form,
+    .transactions {
+        padding: 20px;
+    }
+}
